@@ -1,0 +1,6 @@
+{
+  "name": "모노그래프 사진 앨범",
+  "description": "여러 장의 사진을 올려 한 쪽에 한 장씩 제목과 설명을 적고 PDF로 저장할 수 있는 사진 앨범 제작기",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
